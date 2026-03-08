@@ -1,0 +1,3 @@
+server/
+*.csv
+.DS_Store
